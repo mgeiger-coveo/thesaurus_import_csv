@@ -1,0 +1,3 @@
+definition,condition,description,feature,group,group_definition
+"alias ""SKU"", ""\""stock keeping unit\"""", ""item"", ""\""product variant\"""", ""\""assortment item\""""",,,thesaurus,,
+"alias ""UPC"", ""\""universal product code\"""", ""barcode"", ""gtin"", ""\""product code\""""",,Spotlight the Coveo brand in query results.,thesaurus,,

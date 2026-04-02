@@ -1,0 +1,86 @@
+SKU, stock keeping unit, item, product variant, assortment item
+UPC, universal product code, barcode, gtin, product code
+GTIN, global trade item number, barcode, upc
+PLU, price look-up code, produce code
+Brand, brand name, manufacturer brand
+Private label, store brand, own brand, retailer brand
+Pack, package, pack size, size variant
+Assortment, product assortment, item mix
+POS, point of sale, retail sales data, scanner data, store sales
+RMS, retail measurement services, retail tracking, store data
+Offtake, off-take, retail sales, consumer sales
+Sell-through, sell through, retail sales rate
+Sell-in, shipments, manufacturer sales, distributor sales
+Revenue, sales value, dollar sales, value sales
+Units, unit sales, volume sales, quantity sold
+Volume, sales volume, unit volume
+ACV, all commodity volume, weighted distribution, acv distribution
+TDP, total distribution points, distribution index
+Distribution, product distribution, store distribution
+Numeric distribution, nd, store count distribution
+Weighted distribution, acv, acv distribution
+Availability, in-store availability, on shelf availability
+Out of stock, oos, stockout
+Velocity, sales velocity, rate of sale, ros
+ROS, rate of sale, sales velocity
+Turnover, inventory turnover, stock turn
+Productivity, sales productivity, sales per store
+SPPD, sales per point of distribution, velocity
+SPW, sales per week, weekly velocity
+Promo, promotion, trade promotion, promotional activity
+TPR, temporary price reduction, discount promotion
+EDLP, everyday low price, consistent pricing
+Hi-lo, high low pricing, promotional pricing
+Discount, price reduction, markdown
+Price, retail price, shelf price
+Base price, regular price, non-promoted price
+Lift, promotional lift, sales lift, incremental sales
+Cannibalization, product cannibalization, internal competition
+Share, market share, value share, unit share
+Penetration, household penetration, buyer penetration
+Trial, product trial, first purchase
+Repeat, repeat purchase, repeat rate
+Loyalty, brand loyalty, repeat loyalty
+Switching, brand switching, consumer switching
+Basket, shopping basket, purchase basket
+Basket size, average basket value, basket spend
+Channel, retail channel, sales channel
+Modern trade, large format retail, organized retail
+Traditional trade, small retail, independent stores
+Ecommerce, e-commerce, online retail, digital commerce
+Omnichannel, multi-channel, cross-channel
+Convenience, c-store, convenience store
+Grocery, supermarket, food retail
+Mass, mass retail, big box retail
+Drug, pharmacy, drugstore channel
+Club, warehouse club, wholesale club
+Panel, consumer panel, household panel, panel data
+Household, hh, consumer household
+Shopper, consumer, buyer
+Buyer, purchaser, shopper
+Consumption, product consumption, usage
+Occasion, usage occasion, consumption occasion
+Demographics, consumer demographics, shopper profile
+YoY, year over year, annual growth
+WoW, week over week, weekly growth
+MoM, month over month, monthly growth
+YTD, year to date, cumulative year
+MTD, month to date
+QTD, quarter to date
+MAT, moving annual total, rolling year
+L52W, last 52 weeks, rolling 52 weeks
+Period, time period, reporting period
+Inventory, stock, on hand inventory
+Stock level, inventory level, stock on hand
+Replenishment, restocking, inventory refill
+Distribution center, dc, warehouse
+Lead time, supply lead time, delivery time
+Fill rate, service level, order fulfillment rate
+Backorder, delayed order, unfulfilled order
+Insights, analytics, data insights
+Forecast, demand forecast, sales forecast
+Trend, market trend, sales trend
+Baseline, base sales, non-promoted sales
+Incremental, incremental sales, lift sales
+Index, performance index, benchmark index
+KPI, key performance indicator, metric

@@ -1,0 +1,9 @@
+definition,condition,description,feature,group,group_definition
+"alias ""POS"", ""\""point of sale\"""", ""\""retail sales data\"""", ""\""scanner data\"""", ""\""store sales\""""",,POS synonyms and meaning,thesaurus,,
+"alias ""RMS"", ""\""retail measurement services\"""", ""\""retail tracking\"""", ""\""store data\""""",,RMS synonyms and meaning,thesaurus,,
+"alias ""Offtake"", ""off-take"", ""\""retail sales\"""", ""\""consumer sales\""""",,Offtake synonyms and meaning,thesaurus,,
+"alias ""Sell-through"", ""\""sell through\"""", ""\""retail sales rate\""""",,Sell-through synonyms and meaning,thesaurus,,
+"alias ""Sell-in"", ""shipments"", ""\""manufacturer sales\"""", ""\""distributor sales\""""",,Sell-in synonyms and meaning,thesaurus,,
+"alias ""Revenue"", ""\""sales value\"""", ""\""dollar sales\"""", ""\""value sales\""""",,Revenue synonyms and meaning,thesaurus,,
+"alias ""Units"", ""\""unit sales\"""", ""\""volume sales\"""", ""\""quantity sold\""""",,Units synonyms and meaning,thesaurus,,
+"alias ""Volume"", ""\""sales volume\"""", ""\""unit volume\""""",,Volume synonyms and meaning,thesaurus,,
